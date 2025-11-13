@@ -143,7 +143,7 @@
 
 (define (concatenar-cadenas lista)
   ;; Usamos foldr para mantener el orden correcto de las cadenas.
-  (foldr string-append "" lista))
+  (foldr string-append "" lista))  ;;; !!! si se usa foldl aparece Mundo Hola 
 
 ;; Ejemplo de uso
 (define ejemplo8 '("Hola" " " "Mundo"))
