@@ -3,8 +3,7 @@
 ;; ============================================
 ;; Ejercicio 1 – Contar elementos positivos en una lista
 ;; ============================================
-;; Objetivo:
-;; Usar `filter` y `length` para determinar cuántos elementos positivos contiene una lista.
+
 
 (define (contar-positivos lista)
   ;; Filtra los elementos mayores que 0 y cuenta cuántos hay
@@ -23,10 +22,7 @@
 ;; ============================================
 ;; Ejercicio 2 – Generar lista de cuadrados pares
 ;; ============================================
-;; Objetivo:
-;; Practicar el uso combinado de `filter` y `map`.
-;; 1. Filtrar los números pares de una lista.
-;; 2. Calcular el cuadrado de cada número par.
+
 
 (define (cuadrados-pares lista)
   ;; Primero filtra los números pares, luego aplica el cuadrado
@@ -46,11 +42,6 @@
 ;; ============================================
 ;; Ejercicio 3 – Calcular el factorial de un número
 ;; ============================================
-;; Objetivo:
-;; Implementar recursión simple en Racket.
-;; El factorial de n (n!) se define como:
-;;   n! = n × (n - 1) × (n - 2) × ... × 1
-;; Caso base: 0! = 1
 
 
 (define (factorial n)
@@ -72,9 +63,6 @@
 ;; ============================================
 ;; Ejercicio 4 – Elevar cada número al cubo
 ;; ============================================
-;; Objetivo:
-;; Aplicar funciones lambda dentro de map.
-;; La función (map f lista) aplica f a cada elemento de la lista.
 
 (define (cubos lista)
   ;; Usamos una función anónima (lambda) para elevar cada número al cubo.
@@ -92,12 +80,6 @@
 ;; ============================================
 ;; Ejercicio 5 – Sumar todos los elementos impares
 ;; ============================================
-;; Objetivo:
-;; Usar `filter` y `foldl` combinados para obtener una suma condicional.
-;;
-;; Pasos:
-;; 1. Filtrar los números impares usando `filter` y `odd?`.
-;; 2. Sumar los resultados con `foldl`.
 
 
 (define (sumar-impares lista)
@@ -115,10 +97,6 @@
 ;; ============================================
 ;; Ejercicio 6 – Determinar si una lista contiene números negativos
 ;; ============================================
-;; Objetivo:
-;; Usar `ormap` con una función lambda para verificar condiciones.
-;; `ormap` recorre la lista y devuelve #t si al menos un elemento cumple la condición.
-
 
 (define (contiene-negativos? lista)
   ;; Verifica si algún elemento es menor que 0
@@ -137,10 +115,7 @@
 ;; ============================================
 ;; Ejercicio 7 – Calcular la suma acumulada de una lista
 ;; ============================================
-;; Objetivo:
-;; Reforzar el uso de `foldl` para crear acumuladores personalizados.
-;; La suma acumulada produce una nueva lista donde cada elemento
-;; representa la suma de todos los anteriores hasta esa posición.
+
 
 (define (suma-acumulada lista)
   ;; Usamos foldl para mantener un acumulador con las sumas parciales.
@@ -165,9 +140,6 @@
 ;; ============================================
 ;; Ejercicio 8 – Concatenar cadenas de texto en una lista
 ;; ============================================
-;; Objetivo:
-;; Practicar `foldl` con operaciones sobre cadenas.
-;; Combinar todas las cadenas de una lista en una sola.
 
 (define (concatenar-cadenas lista)
   ;; Usamos foldr para mantener el orden correcto de las cadenas.
@@ -186,9 +158,6 @@
 ;; ============================================
 ;; Ejercicio 9 – Generar lista con el doble de los números mayores que 5
 ;; ============================================
-;; Objetivo:
-;; Combinar `map` y `filter` con condiciones lógicas.
-;; Primero filtrar los números mayores que 5, y luego duplicarlos.
 
 
 (define (dobles-mayores-que-5 lista)
@@ -209,9 +178,6 @@
 ;; ============================================
 ;; Ejercicio 10 – Invertir el orden de una lista
 ;; ============================================
-;; Objetivo:
-;; Usar `foldl` o recursión para invertir el orden de los elementos.
-
 
 (define (invertir-lista lista)
   ;; foldl recorre de izquierda a derecha, agregando cada elemento al frente del acumulador.
@@ -230,10 +196,6 @@
 ;; ============================================
 ;; Ejercicio 11 – Crear una función que reciba una función como parámetro
 ;; ============================================
-;; Objetivo:
-;; Comprender la naturaleza de las funciones de orden superior.
-;; Una función puede recibir otra función como argumento y aplicarla
-;; a todos los elementos de una lista.
 
 
 ;; Definimos una función de orden superior
@@ -255,16 +217,10 @@
 
 
 
-
-
-
-
 ;; ============================================
 ;; Ejercicio 12 – Reto integrador: combinar múltiples funciones
 ;; ============================================
-;; Objetivo:
-;; Usar `map`, `filter` y `foldl` para calcular el promedio
-;; de los números mayores a 5 en una lista.
+
 
 
 (define (promedio-mayores-que lista)
